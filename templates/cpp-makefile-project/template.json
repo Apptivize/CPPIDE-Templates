@@ -1,0 +1,13 @@
+{
+  "id": "cpp-makefile-project",
+  "name": "Makefile C++ Project",
+  "description": "Flexible Makefile-driven C++ template with build, run, and clean targets.",
+  "category": "Build Systems",
+  "buildSystem": "MAKEFILE",
+  "standard": "CPP17",
+  "author": {
+    "name": "Akshat",
+    "github": "https://github.com/AkshatDeveloper06",
+    "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+  }
+}

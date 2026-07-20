@@ -1,0 +1,13 @@
+{
+  "id": "cpp-console-starter",
+  "name": "Modern C++ Console Starter",
+  "description": "Modern C++ starter featuring std::vector, lambdas, auto typing, and clean CMake setup.",
+  "category": "Console & Core",
+  "buildSystem": "CMAKE",
+  "standard": "CPP17",
+  "author": {
+    "name": "Akshat",
+    "github": "https://github.com/AkshatDeveloper06",
+    "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+  }
+}

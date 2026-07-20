@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "last_updated": "2026-07-20",
+  "repository_owner": "AkshatDeveloper06",
+  "repository_name": "CPPIDE-Templates",
+  "default_branch": "main",
+  "templates": [
+    {
+      "id": "c-console-basic",
+      "name": "C Standard Console App",
+      "description": "Standard C starter with dynamic memory allocation, math functions, and CMake build script.",
+      "category": "Console & Core",
+      "buildSystem": "CMAKE",
+      "standard": "C11",
+      "path": "templates/c-console-basic",
+      "tags": ["C", "CMake", "Memory", "Standard Library"],
+      "author": {
+        "name": "Akshat",
+        "github": "https://github.com/AkshatDeveloper06",
+        "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+      }
+    },
+    {
+      "id": "cpp-console-starter",
+      "name": "Modern C++ Console Starter",
+      "description": "Modern C++ starter featuring std::vector, lambdas, auto typing, and clean CMake setup.",
+      "category": "Console & Core",
+      "buildSystem": "CMAKE",
+      "standard": "CPP17",
+      "path": "templates/cpp-console-starter",
+      "tags": ["C++17", "CMake", "STL", "Console"],
+      "author": {
+        "name": "Akshat",
+        "github": "https://github.com/AkshatDeveloper06",
+        "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+      }
+    },
+    {
+      "id": "cpp-oop-bank-system",
+      "name": "C++ OOP Modular Project",
+      "description": "Multi-file Object Oriented C++ template with clean header and source separation.",
+      "category": "Architecture & OOP",
+      "buildSystem": "CMAKE",
+      "standard": "CPP17",
+      "path": "templates/cpp-oop-bank-system",
+      "tags": ["C++17", "OOP", "Header/Source", "Classes"],
+      "author": {
+        "name": "Akshat",
+        "github": "https://github.com/AkshatDeveloper06",
+        "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+      }
+    },
+    {
+      "id": "cpp-algo-ds-template",
+      "name": "Data Structures & Algorithms",
+      "description": "C++ template optimized for data structures, algorithms, fast I/O, and problem solving.",
+      "category": "Algorithms & CP",
+      "buildSystem": "CMAKE",
+      "standard": "CPP20",
+      "path": "templates/cpp-algo-ds-template",
+      "tags": ["C++20", "FastIO", "STL", "Algorithms"],
+      "author": {
+        "name": "Akshat",
+        "github": "https://github.com/AkshatDeveloper06",
+        "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+      }
+    },
+    {
+      "id": "cpp-makefile-project",
+      "name": "Makefile C++ Project",
+      "description": "Flexible Makefile-driven C++ template with build, run, and clean targets.",
+      "category": "Build Systems",
+      "buildSystem": "MAKEFILE",
+      "standard": "CPP17",
+      "path": "templates/cpp-makefile-project",
+      "tags": ["C++17", "Makefile", "G++", "Build Automation"],
+      "author": {
+        "name": "Akshat",
+        "github": "https://github.com/AkshatDeveloper06",
+        "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+      }
+    },
+    {
+      "id": "cpp-file-io-utility",
+      "name": "C++ File Stream Utility",
+      "description": "File processing starter showing fstream reading/writing, parsing, and error handling.",
+      "category": "File & Systems",
+      "buildSystem": "CMAKE",
+      "standard": "CPP17",
+      "path": "templates/cpp-file-io-utility",
+      "tags": ["C++17", "File IO", "Fstream", "Parsing"],
+      "author": {
+        "name": "Akshat",
+        "github": "https://github.com/AkshatDeveloper06",
+        "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+      }
+    }
+  ]
+}

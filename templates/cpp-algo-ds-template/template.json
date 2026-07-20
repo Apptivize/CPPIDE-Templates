@@ -1,0 +1,13 @@
+{
+  "id": "cpp-algo-ds-template",
+  "name": "Data Structures & Algorithms",
+  "description": "C++ template optimized for data structures, algorithms, fast I/O, and problem solving.",
+  "category": "Algorithms & CP",
+  "buildSystem": "CMAKE",
+  "standard": "CPP20",
+  "author": {
+    "name": "Akshat",
+    "github": "https://github.com/AkshatDeveloper06",
+    "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+  }
+}

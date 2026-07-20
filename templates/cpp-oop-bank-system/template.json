@@ -1,0 +1,13 @@
+{
+  "id": "cpp-oop-bank-system",
+  "name": "C++ OOP Modular Project",
+  "description": "Multi-file Object Oriented C++ template with clean header and source separation.",
+  "category": "Architecture & OOP",
+  "buildSystem": "CMAKE",
+  "standard": "CPP17",
+  "author": {
+    "name": "Akshat",
+    "github": "https://github.com/AkshatDeveloper06",
+    "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+  }
+}

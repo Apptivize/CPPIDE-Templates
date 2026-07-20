@@ -1,0 +1,13 @@
+{
+  "id": "c-console-basic",
+  "name": "C Standard Console App",
+  "description": "Standard C starter with dynamic memory allocation, math functions, and CMake build script.",
+  "category": "Console & Core",
+  "buildSystem": "CMAKE",
+  "standard": "C11",
+  "author": {
+    "name": "Akshat",
+    "github": "https://github.com/AkshatDeveloper06",
+    "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+  }
+}

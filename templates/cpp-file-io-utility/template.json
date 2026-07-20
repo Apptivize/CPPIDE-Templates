@@ -1,0 +1,13 @@
+{
+  "id": "cpp-file-io-utility",
+  "name": "C++ File Stream Utility",
+  "description": "File processing starter showing fstream reading/writing, parsing, and error handling.",
+  "category": "File & Systems",
+  "buildSystem": "CMAKE",
+  "standard": "CPP17",
+  "author": {
+    "name": "Akshat",
+    "github": "https://github.com/AkshatDeveloper06",
+    "avatarUrl": "https://github.com/AkshatDeveloper06.png"
+  }
+}
